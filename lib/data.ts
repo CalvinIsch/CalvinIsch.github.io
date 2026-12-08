@@ -56,6 +56,13 @@ export const news: NewsItem[] = [
 
 export const projects: Project[] = [
   {
+    title: "Tell me about...",
+    description:
+      "A story app for my kid Clara, built almost entirely by Claude but personalized for her.",
+    tags: ["Claude Code", "Storytelling"],
+    links: [{ label: "Stories", href: "/tell-me-about/index.html" }],
+  },
+  {
     title: "Garden of Forking Chatbots",
     description:
       "A platform for exploring how LLMs answer empirical questions differently depending on who asks. Follow three simulated users with opposing views and see whether models give evidence or tell people what they want to hear.",
